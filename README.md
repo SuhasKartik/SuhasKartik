@@ -1,20 +1,20 @@
 # Hi, I'm G Suhas Kartik 👋
 
 🎓 Computer Science Engineering Student  
-📊 Data Analytics | Machine Learning | Data Science
+📊 Data Analytics | Data Modeling | Data Science
 📍 India  
 
 ---
 
 ## 💼 Professional Summary
 
-Computer Science Engineering student with hands-on experience in data analytics, machine learning, and retrieval-based AI systems. 
+Computer Science Engineering student with hands-on experience in data analytics, machine learning models, and retrieval-based AI systems. 
 
 Experienced in working within startup environments on KPI tracking, marketing performance analysis, funnel metrics, and dashboard development. Skilled in transforming raw data into actionable business insights and supporting data-driven decision making.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Skills
 
 ### Programming & Data
 - Python, SQL (Joins, Aggregations, Subqueries)
