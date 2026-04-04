@@ -2,14 +2,14 @@
 
 🎓 Computer Science Engineering Student  
 📊 Data Analytics | Data Modeling | Data Science
-📍 India  
+
+📍Karnataka, India
 
 ---
 
 ## 💼 Professional Summary
 
-Computer Science Engineering student with hands-on experience in data analytics, machine learning models, and retrieval-based AI systems. 
-
+Computer Science Engineering student with hands-on experience in data analytics, building machine learning models, and retrieval-based AI systems. 
 Experienced in working within startup environments on KPI tracking, marketing performance analysis, funnel metrics, and dashboard development. Skilled in transforming raw data into actionable business insights and supporting data-driven decision making.
 
 ---
@@ -67,4 +67,11 @@ Experienced in working within startup environments on KPI tracking, marketing pe
 ### 🔹 RAGNET — Retrieval-Augmented QA System
 - Developed document-based question answering system  
 - Implemented embeddings and vector-based semantic search  
-- Improved response relevance by ~30% through optimization  
+- Improved response relevance by ~30% through optimization
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/suhaskartik/
+- 📧 Email: suhaskartik312@gmail.com
