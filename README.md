@@ -1,6 +1,6 @@
 # Hi, I'm G Suhas Kartik 👋
 
-🎓 Computer Science Engineering Student  
+🎓 Computer Science Engineer  
 📊 Artificial Intelligence | Data Modeling | Data Science
 
 📍Karnataka, India
