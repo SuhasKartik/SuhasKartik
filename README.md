@@ -1,7 +1,7 @@
 # Hi, I'm G Suhas Kartik 👋
 
 🎓 Computer Science Engineering Student  
-📊 Data Analytics | Data Modeling | Data Science
+📊 Artificial Intelligence | Data Modeling | Data Science
 
 📍Karnataka, India
 
@@ -9,8 +9,11 @@
 
 ## 💼 Professional Summary
 
-Computer Science Engineering student with hands-on experience in data analytics, building machine learning models, and retrieval-based AI systems. 
-Experienced in working within startup environments on KPI tracking, marketing performance analysis, funnel metrics, and dashboard development. Skilled in transforming raw data into actionable business insights and supporting data-driven decision making.
+Computer Science Engineering graduate with hands-on experience in Python, Generative AI, Large Language Models (LLMs), and
+Retrieval-Augmented Generation (RAG). Experienced in building AI-driven applications using LangChain, LlamaIndex, embeddings,
+vector search, and semantic retrieval, with a strong foundation in data preprocessing, feature engineering, model evaluation, and
+AI application development. Passionate about pursuing a career as an AI Engineer, with a focus on LLM-based applications, RAG
+pipelines, Agentic AI, and scalable AI solutions that address real-world business and user needs.
 
 ---
 
@@ -45,8 +48,8 @@ Experienced in working within startup environments on KPI tracking, marketing pe
 
 ## 💼 Experience
 
-### Data Analyst Intern — OptyReach
-📅 Jan 2025 – Jun 2025  
+### Data Analyst Intern — Onsix Labs
+📅 Jan 2026 – May 2026 
 
 - Processed and standardized large marketing datasets using Python and SQL  
 - Performed campaign analysis using joins and aggregations across relational databases  
@@ -59,15 +62,20 @@ Experienced in working within startup environments on KPI tracking, marketing pe
 
 ## 📂 Projects
 
-### 🔹 ATTRIX — HR Attrition Analysis & Visualization
-- Cleaned and standardized 10,000+ HR records  
-- Derived workforce KPIs and conducted cohort-style analysis  
-- Built Tableau dashboards to support HR decision-making  
+### RAGFlow — Asynchronous Document Retrieval System (Python, LangChain, FastAPI, RQ, Valkey, Redis) 
+• Built an end-to-end RAG pipeline for PDF question answering with document ingestion, chunking, embeddings, and Qdrant vector
+search.
+• Implemented semantic retrieval and GPT-5 generation, using retrieved document context and page metadata to produce grounded,
+source-aware responses.
+• Developed an asynchronous backend with FastAPI, RQ, and Valkey, enabling background RAG processing through job-based APIs.
 
-### 🔹 RAGNET — Retrieval-Augmented QA System
-- Developed document-based question answering system  
-- Implemented embeddings and vector-based semantic search  
-- Improved response relevance by ~30% through optimization
+### Methane Detection & Predictive Alert System (Python, IoT, Machine Learning) 
+• Developed an AI-enabled IoT system to monitor methane and environmental parameters and classify risk as Safe, Moderate, High,
+or Critical.
+• Built an LSTM-based time-series forecasting model to predict future methane levels and enable proactive hazard detection and
+implemented a Random Forest classifier for methane risk assessment.
+• Developed ML pipelines using Python, Pandas, NumPy, Scikit-learn, and TensorFlow,, integrating sensor data with predictive
+analytics and automated alerts.
 
 ---
 
