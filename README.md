@@ -1,81 +1,112 @@
 # Hi, I'm G Suhas Kartik 👋
 
-🎓 Computer Science Engineer  
-📊 Artificial Intelligence | Data Modeling | Data Science
+**Python Developer | Applied AI | Generative AI & LLM Engineering**
 
-📍Karnataka, India
+🎓 Computer Science Engineering Graduate  
+📍 India
 
 ---
 
 ## 💼 Professional Summary
 
-Computer Science Engineering graduate with hands-on experience in Python, Generative AI, Large Language Models (LLMs), and
-Retrieval-Augmented Generation (RAG). Experienced in building AI-driven applications using LangChain, LlamaIndex, embeddings,
-vector search, and semantic retrieval, with a strong foundation in data preprocessing, feature engineering, model evaluation, and
-AI application development. Passionate about pursuing a career as an AI Engineer, with a focus on LLM-based applications, RAG
-pipelines, Agentic AI, and scalable AI solutions that address real-world business and user needs.
+Computer Science Engineering graduate focused on building AI-powered applications using Python, Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG). Hands-on experience developing asynchronous document retrieval systems, semantic search pipelines, AI-powered support solutions, and API-integrated applications using LangChain, LlamaIndex, Qdrant, and FastAPI.
+
+Experienced in backend application development, data processing, vector search, background job processing, and machine learning fundamentals. Interested in building intelligent AI agents, enterprise automation solutions, and scalable LLM-powered applications that solve practical business problems.
 
 ---
 
 ## 🛠️ Tech Skills
 
-### Programming & Data
+### Programming & Backend Development
 - Python, SQL (Joins, Aggregations, Subqueries)
-- Data Cleaning, Transformation, Validation
+- FastAPI, Streamlit
+- REST API Integration
+- Asynchronous Job Processing
+- Git, GitHub
+
+### Generative AI & LLM Engineering
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- LangChain, LlamaIndex
+- Embeddings and Semantic Search
+- Document Ingestion and Chunking
+- Context-Aware Retrieval
+- AI Agent Development
+- Model Context Protocol (MCP)
+
+### Vector Databases & Infrastructure
+- Qdrant
+- Valkey, Redis
+- RQ (Background Job Processing)
+- Docker (Foundational Knowledge)
+
+### Machine Learning & Data Science
+- Pandas, NumPy, Scikit-learn
 - Exploratory Data Analysis (EDA)
-
-### Analytics & Business Intelligence
-- KPI Tracking, Funnel Analysis, Cohort Analysis
-- Marketing Analytics
-- Dashboard Development (Tableau, Excel)
-
-### Machine Learning
-- Feature Engineering
+- Data Cleaning and Feature Engineering
 - Logistic Regression, Random Forest
 - Model Evaluation (Accuracy, Precision, Recall, ROC-AUC)
 
-### AI & Retrieval Systems
+### Analytics & Visualization
+- Tableau, Excel
+- KPI Tracking and Funnel Analysis
+- Dashboard Development
+- Data Modeling and Analysis
+
+---
+
+## 🚀 Projects
+
+### 1. PayPilot AI — AI-Powered Financial Intelligence Platform
+**Python | Streamlit | PayPal Sandbox API | Automated Testing**
+
+- Developed a fintech application integrating PayPal Sandbox APIs for invoice management and financial insights.
+- Implemented invoice processing, payment-status tracking, and overdue/outstanding balance calculations.
+- Built modular Python services with multi-currency handling and automated test coverage.
+- Developed an interactive financial dashboard with AI-assisted capabilities.
+
+### 2. RAGFlow — Asynchronous Document Retrieval System
+**Python | LangChain | FastAPI | Qdrant | RQ | Valkey**
+
+- Built an end-to-end RAG pipeline for PDF question answering, covering document ingestion, text chunking, embeddings, and Qdrant vector search.
+- Implemented semantic retrieval and GPT-5 generation using retrieved document context and page metadata to produce grounded, source-aware responses.
+- Developed asynchronous document-processing workflows using FastAPI, RQ, and Valkey.
+- Implemented job-based APIs for background RAG processing.
+
+### 3. Hiver Support RAG Agent
+**Python | Qdrant | LLMs | Semantic Search**
+
+- Developed a retrieval-based AI support solution using a large customer-support dataset.
+- Worked with approximately 2.8 million dataset rows and analyzed over 798,000 support cases.
+- Created a Qdrant-backed retrieval pipeline with 5,000 indexed support documents.
+- Implemented semantic retrieval to identify relevant historical support cases for contextual AI responses.
+
+### 4. Freshdesk MCP Integration
+**Python | Model Context Protocol (MCP) | Pytest**
+
+- Developed a mock Freshdesk ticket connector as part of an MCP integration assignment.
+- Implemented ticket-related connector functionality and validated expected interactions.
+- Built automated tests covering connector behavior, with 26 tests passing.
+
+### 5. Methane Detection & Predictive Alert System
+**Python | IoT | Machine Learning | Scikit-learn | TensorFlow**
+
+- Developed an IoT-based monitoring system to analyze methane and environmental parameters.
+- Implemented a Random Forest classifier to categorize methane-related risks as Safe, Moderate, High, or Critical.
+- Explored LSTM-based time-series forecasting for predicting future methane levels.
+- Developed data-processing and machine-learning pipelines using Pandas, NumPy, and Scikit-learn.
+
+---
+
+## 🎯 Areas of Interest
+
+- Applied Artificial Intelligence
+- Generative AI and LLM Engineering
 - Retrieval-Augmented Generation (RAG)
-- LlamaIndex, LangChain
-- Vector Databases (Qdrant), Semantic Search
-
-### Tools & Technologies
-- FastAPI, Streamlit
-- Git, GitHub, Docker
-- VS Code, PyCharm
-
----
-
-## 💼 Experience
-
-### Data Analyst Intern — Onsix Labs
-📅 Jan 2026 – May 2026 
-
-- Processed and standardized large marketing datasets using Python and SQL  
-- Performed campaign analysis using joins and aggregations across relational databases  
-- Tracked KPIs such as engagement rate and conversion metrics  
-- Built 6+ interactive Tableau dashboards for performance monitoring  
-- Identified funnel drop-offs and supported optimization strategies  
-- Collaborated with teams to translate data insights into business decisions  
-
----
-
-## 📂 Projects
-
-### RAGFlow — Asynchronous Document Retrieval System (Python, LangChain, FastAPI, RQ, Valkey, Redis) 
-• Built an end-to-end RAG pipeline for PDF question answering with document ingestion, chunking, embeddings, and Qdrant vector
-search.
-• Implemented semantic retrieval and GPT-5 generation, using retrieved document context and page metadata to produce grounded,
-source-aware responses.
-• Developed an asynchronous backend with FastAPI, RQ, and Valkey, enabling background RAG processing through job-based APIs.
-
-### Methane Detection & Predictive Alert System (Python, IoT, Machine Learning) 
-• Developed an AI-enabled IoT system to monitor methane and environmental parameters and classify risk as Safe, Moderate, High,
-or Critical.
-• Built an LSTM-based time-series forecasting model to predict future methane levels and enable proactive hazard detection and
-implemented a Random Forest classifier for methane risk assessment.
-• Developed ML pipelines using Python, Pandas, NumPy, Scikit-learn, and TensorFlow,, integrating sensor data with predictive
-analytics and automated alerts.
+- Agentic AI and MCP
+- Enterprise AI Automation
+- Backend Engineering and Scalable Applications
+- Machine Learning and Data Science
 
 ---
 
